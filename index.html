@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teacher Yasha | Aulas de inglês online, 1 a 1</title>
+<meta name="description" content="Aulas de inglês online personalizadas com a Teacher Yasha. Aprenda no seu ritmo, sem pressão, com conexão humana e acompanhamento individual.">
+<link rel="canonical" href="https://teacheryasha.github.io/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Teacher Yasha">
+<meta property="og:url" content="https://teacheryasha.github.io/">
+<meta property="og:title" content="Teacher Yasha | Aulas de inglês online, 1 a 1">
+<meta property="og:description" content="Aprenda inglês de forma leve, prática e personalizada, com conversação desde a primeira aula.">
+<meta property="og:image" content="https://teacheryasha.github.io/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Teacher Yasha, professora de inglês, ao lado do texto: aprenda inglês de forma leve, prática e personalizada.">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/schibsted-grotesk-latin.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/yasha-portrait-720.webp" imagesrcset="assets/img/yasha-portrait-480.webp 480w, assets/img/yasha-portrait-720.webp 720w, assets/img/yasha-portrait-900.webp 900w" imagesizes="(min-width: 960px) 480px, 100vw" type="image/webp">
+<style>
+/* Teacher Yasha
+   Cores: tinta, cinza das fotos e o rosa da marca (todas com contraste AA ou melhor).
+   Fontes: Schibsted Grotesk (texto e títulos) e Source Serif 4 (citações), hospedadas em assets/fonts. */
+
+@font-face {
+  font-family: "Schibsted Grotesk"; font-style: normal; font-weight: 400 800; font-display: swap;
+  src: url(assets/fonts/schibsted-grotesk-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Serif 4"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url(assets/fonts/source-serif-4-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --tinta: #1b1a1e;
+  --apagado: #57525c;      /* 7,6:1 no branco */
+  --linha: #dcd9df;
+  --papel: #ffffff;
+  --cinza: #eff0f0;
+  --rosa: #9e2f57;         /* 7,0:1 no branco */
+  --rosa-escuro: #7d2244;
+  --rosa-claro: #f5e6eb;
+  --rosa-no-escuro: #e8a9bf;
+  --texto-no-escuro: #cdc8d0;
+  --sans: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --serif: "Source Serif 4", Georgia, serif;
+  --raio: 6px;
+  --topo: 72px;
+  --g: 20px;              /* margem lateral */
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--topo) + 16px); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--tinta);
+  font: 400 17px/1.6 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+a { color: inherit; }
+p { text-wrap: pretty; }
+svg { width: 20px; height: 20px; flex: none; }
+
+.wrap { width: min(100% - 2 * var(--g), 1160px); margin-inline: auto; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+.pular {
+  position: absolute; left: 16px; top: -80px; z-index: 50;
+  background: var(--tinta); color: #fff; padding: 12px 18px; border-radius: var(--raio);
+  font-weight: 700; text-decoration: none;
+}
+.pular:focus { top: 12px; }
+main:focus { outline: none; }
+
+:focus-visible { outline: 3px solid var(--rosa); outline-offset: 3px; border-radius: 4px; }
+.painel :focus-visible { outline-color: #fff; }
+
+/* Botões */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 52px; padding: 14px 24px; border-radius: 8px;
+  font: 700 17px/1.2 var(--sans); text-decoration: none;
+  transition: background-color .15s ease;
+}
+.btn svg { width: 18px; height: 18px; }
+.btn--rosa { background: var(--rosa); color: #fff; }
+.btn--rosa:hover { background: var(--rosa-escuro); }
+.btn--branco { background: #fff; color: var(--rosa-escuro); }
+.btn--branco:hover { background: var(--rosa-claro); }
+.btn--peq { min-height: 44px; padding: 10px 18px; font-size: 16px; }
+
+/* Topo */
+.topo {
+  position: sticky; top: 0; z-index: 30;
+  background: var(--papel); border-bottom: 1px solid var(--linha);
+}
+.topo .wrap { position: relative; display: flex; align-items: center; gap: 16px; min-height: var(--topo); }
+.marca { font-size: 21px; font-weight: 500; letter-spacing: -.01em; text-decoration: none; white-space: nowrap; }
+.marca b { font-weight: 800; color: var(--rosa); }
+.topo .marca { margin-right: auto; }
+.nav ul { display: flex; gap: 2px; }
+.nav a {
+  display: block; padding: 10px 12px; border-radius: var(--raio);
+  font-weight: 500; font-size: 16px; text-decoration: none;
+}
+.nav a:hover { color: var(--rosa); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.topo__cta { margin-left: 12px; }
+.menu-btn {
+  display: none; align-items: center; gap: 8px; min-height: 44px; padding: 8px 14px;
+  background: none; border: 1px solid var(--linha); border-radius: 8px;
+  font: 600 16px/1 var(--sans); color: var(--tinta); cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .js .menu-btn { display: inline-flex; order: 2; }
+  .js .topo__cta { order: 1; margin-left: 0; }
+  .js .nav {
+    display: none; position: absolute; top: 100%; left: calc(-1 * var(--g)); right: calc(-1 * var(--g));
+    background: var(--papel); border-bottom: 1px solid var(--linha);
+    padding: 4px var(--g) 16px; box-shadow: 0 12px 24px rgba(27, 26, 30, .08);
+  }
+  .js .nav.aberto { display: block; }
+  .js .nav ul { flex-direction: column; }
+  .js .nav a { padding: 14px 2px; font-size: 18px; border-bottom: 1px solid var(--linha); border-radius: 0; }
+  .js .nav li:last-child a { border-bottom: 0; }
+  html:not(.js) .topo .wrap { flex-wrap: wrap; padding-block: 8px; }
+  html:not(.js) .nav { order: 3; width: 100%; }
+  html:not(.js) .nav ul { flex-wrap: wrap; }
+}
+@media (max-width: 460px) {
+  .js .topo__cta { display: none; }
+}
+
+/* Tipografia comum */
+.sobretitulo { font-weight: 700; font-size: 15px; color: var(--rosa); margin-bottom: 14px; }
+h1 {
+  font-size: clamp(40px, 4.9vw, 64px); line-height: 1.04; font-weight: 800;
+  letter-spacing: -.028em; text-wrap: pretty; margin-bottom: 24px; max-width: 11.5em;
+}
+h2 {
+  font-size: clamp(31px, 3.7vw, 48px); line-height: 1.08; font-weight: 800;
+  letter-spacing: -.022em; text-wrap: balance;
+}
+h3 { font-size: 20px; line-height: 1.3; font-weight: 700; letter-spacing: -.005em; }
+h3 + p { margin-top: 6px; color: var(--apagado); }
+.intro { margin-top: 20px; font-size: 19px; color: var(--apagado); max-width: 36em; }
+
+.secao { padding: 104px 0; }
+.secao--cinza { background: var(--cinza); }
+.secao--sem-topo { padding-top: 0; }
+
+/* Hero */
+.hero { padding: 56px 0 96px; }
+.hero .wrap {
+  display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+  gap: 72px; align-items: center;
+}
+.abre { font-size: clamp(18px, 1.55vw, 20px); color: var(--apagado); max-width: 33em; margin-bottom: 32px; }
+.hero__acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+.zap { font-size: 16px; color: var(--apagado); }
+.zap a { color: var(--tinta); font-weight: 700; text-underline-offset: 4px; white-space: nowrap; }
+.zap a:hover { color: var(--rosa); }
+.fatos {
+  display: flex; flex-wrap: wrap; gap: 12px 28px;
+  margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--linha);
+}
+.fatos li { display: flex; align-items: center; gap: 10px; font-weight: 500; }
+.fatos svg { color: var(--rosa); width: 18px; height: 18px; }
+.hero__foto img {
+  width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 22%;
+  border-radius: var(--raio); background: var(--cinza);
+}
+
+/* Verdade */
+.dividido { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 72px; align-items: start; }
+.dores { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+.dores li { padding: 26px 0 30px; border-top: 1px solid var(--linha); }
+
+/* Jornada */
+.jornada { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 80px; align-items: start; }
+.jornada__foto { position: sticky; top: calc(var(--topo) + 32px); }
+.jornada__foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 40%; border-radius: var(--raio); }
+.citacao { margin-top: 28px; padding-left: 20px; border-left: 3px solid var(--rosa); }
+.citacao p { font: 400 21px/1.45 var(--serif); }
+.capitulos { margin-top: 40px; }
+.capitulos li { padding: 24px 0 28px; border-top: 1px solid #cfccd3; }
+.capitulos li:last-child { padding-bottom: 0; }
+.cap { font-weight: 700; font-size: 15px; color: var(--rosa); margin-bottom: 4px; }
+.capitulos h3 { font-size: 23px; }
+
+/* Método */
+.cabeca { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 72px; align-items: end; }
+.cabeca .intro { margin-top: 0; }
+.metodo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 40px; margin-top: 64px; }
+.metodo li { padding-top: 22px; border-top: 2px solid var(--tinta); }
+
+/* Experiência */
+.experiencia { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 80px; align-items: center; padding-top: 104px; border-top: 1px solid var(--linha); }
+.itens { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 32px; margin-top: 44px; }
+.itens li { display: flex; gap: 14px; }
+.itens svg { width: 26px; height: 26px; padding: 5px; border-radius: 50%; background: var(--rosa-claro); color: var(--rosa); margin-top: 1px; }
+.itens h3 { font-size: 18px; }
+.experiencia__foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 28%; border-radius: var(--raio) var(--raio) 0 0; }
+.semana {
+  display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; align-items: center;
+  padding: 18px 20px; background: var(--tinta); color: #fff; border-radius: 0 0 var(--raio) var(--raio);
+}
+.semana__rotulo { grid-column: 1; font-weight: 700; color: var(--rosa-no-escuro); font-size: 15px; }
+.semana__texto { grid-column: 1; font-size: 17px; line-height: 1.4; }
+.semana__tag {
+  grid-column: 2; grid-row: 1 / span 2; font-weight: 700; font-size: 14px;
+  padding: 6px 12px; border: 1px solid rgba(255, 255, 255, .4); border-radius: 999px; white-space: nowrap;
+}
+
+/* Painéis (transformação e contato) */
+.painel { border-radius: 10px; padding: 72px 64px; }
+.painel--escuro { background: var(--tinta); color: #fff; }
+.painel--escuro .sobretitulo { color: var(--rosa-no-escuro); }
+.painel--escuro h2 { max-width: 15em; }
+.ganhos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 52px; }
+.ganhos li { padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, .28); }
+.ganhos h3 + p { color: var(--texto-no-escuro); }
+
+.painel--rosa {
+  background: var(--rosa); color: #fff;
+  display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; align-items: center;
+}
+.painel--rosa .sobretitulo { color: var(--rosa-claro); }
+.painel--rosa .intro { color: #fff; }
+.contato__acoes { display: grid; gap: 24px; justify-items: start; }
+.canais { display: grid; gap: 10px; }
+.canais li { display: flex; align-items: center; gap: 10px; font-weight: 500; }
+.canais a { text-underline-offset: 4px; }
+.canais a:hover { text-decoration-thickness: 2px; }
+
+/* Vida */
+.vida { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 80px; align-items: center; }
+.valores { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 44px; }
+.valores li { padding-top: 18px; border-top: 1px solid var(--linha); }
+.vida__foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 52%; border-radius: var(--raio); }
+.vida__foto figcaption { margin-top: 12px; font-size: 15px; color: var(--apagado); }
+
+/* Alunas */
+.depoimentos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; }
+.depo {
+  display: flex; flex-direction: column; background: var(--papel);
+  border-radius: var(--raio); padding: 32px 30px 28px;
+}
+.depo blockquote { flex: 1; }
+.depo blockquote p { font: 400 21px/1.45 var(--serif); }
+.depo blockquote p::before { content: "“"; }
+.depo blockquote p::after { content: "”"; }
+.depo figcaption { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--linha); display: grid; }
+.depo strong { font-size: 17px; }
+.depo span { font-size: 15px; color: var(--apagado); }
+
+/* Rodapé */
+.rodape { border-top: 1px solid var(--linha); padding: 56px 0 40px; }
+.rodape .wrap { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 32px 48px; align-items: start; }
+.rodape__marca p + p { margin-top: 6px; color: var(--apagado); }
+.rodape__links { display: grid; grid-template-columns: repeat(2, auto); gap: 4px 28px; justify-content: start; }
+.rodape__links a, .rodape__redes a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; text-decoration: none; font-weight: 500; }
+.rodape__links a:hover, .rodape__redes a:hover { color: var(--rosa); text-decoration: underline; text-underline-offset: 4px; }
+.rodape__redes { display: grid; gap: 4px; }
+.rodape__fim { grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid var(--linha); font-size: 15px; color: var(--apagado); }
+
+/* Tablet */
+@media (max-width: 960px) {
+  .hero .wrap, .dividido, .jornada, .cabeca, .experiencia, .vida, .painel--rosa { grid-template-columns: 1fr; gap: 48px; }
+  .hero__foto { max-width: 520px; }
+  .jornada__foto { position: static; max-width: 520px; }
+  .experiencia__foto, .vida__foto { max-width: 520px; }
+  .cabeca { gap: 0; }
+  .cabeca .intro { margin-top: 20px; }
+  .metodo { grid-template-columns: repeat(2, 1fr); }
+  .ganhos { grid-template-columns: repeat(2, 1fr); }
+  .depoimentos { grid-template-columns: 1fr; max-width: 640px; }
+  .rodape .wrap { grid-template-columns: 1fr 1fr; }
+  .rodape__marca { grid-column: 1 / -1; }
+}
+
+/* Celular */
+@media (max-width: 600px) {
+  :root { --g: 16px; }
+  body { font-size: 16px; }
+  .hero { padding: 36px 0 64px; }
+  .secao { padding: 72px 0; }
+  .secao--sem-topo { padding-top: 0; }
+  .experiencia { padding-top: 72px; }
+  .intro { font-size: 17px; }
+  .hero__acoes .btn { width: 100%; }
+  .fatos { flex-direction: column; margin-top: 36px; }
+  .dores, .metodo, .itens, .ganhos, .valores { grid-template-columns: 1fr; }
+  .metodo { gap: 32px; margin-top: 44px; }
+  .valores { gap: 20px; }
+  .painel { padding: 48px 24px; border-radius: 8px; }
+  .contato__acoes, .contato__acoes .btn { width: 100%; }
+  .depo { padding: 26px 22px 22px; }
+  .depo blockquote p, .citacao p { font-size: 19px; }
+  .rodape .wrap { grid-template-columns: 1fr; }
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://teacheryasha.github.io/#yasha",
+      "name": "Teacher Yasha",
+      "jobTitle": "Professora de inglês",
+      "url": "https://teacheryasha.github.io/",
+      "image": "https://teacheryasha.github.io/assets/img/yasha-portrait.jpg",
+      "knowsLanguage": ["pt-BR", "en"],
+      "sameAs": ["https://www.instagram.com/teacher_yasha/"]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://teacheryasha.github.io/#aulas",
+      "name": "Aulas de inglês online, 1 a 1",
+      "serviceType": "Aulas particulares de inglês",
+      "description": "Aulas de inglês online personalizadas, com conversação desde a primeira aula e acompanhamento individual.",
+      "provider": {"@id": "https://teacheryasha.github.io/#yasha"},
+      "areaServed": {"@type": "Country", "name": "Brasil"},
+      "availableLanguage": ["pt-BR", "en"],
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://wa.me/5597984433028"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://teacheryasha.github.io/#site",
+      "url": "https://teacheryasha.github.io/",
+      "name": "Teacher Yasha",
+      "inLanguage": "pt-BR",
+      "publisher": {"@id": "https://teacheryasha.github.io/#yasha"}
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></g></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-fechar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#conteudo" aria-label="Teacher Yasha, início">Teacher <b>Yasha</b></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+      <svg aria-hidden="true"><use href="#i-menu"/></svg><span>Menu</span>
+    </button>
+    <nav class="nav" id="menu" aria-label="Seções do site">
+      <ul>
+        <li><a href="#sobre">História</a></li>
+        <li><a href="#metodo">Método</a></li>
+        <li><a href="#experiencia">Experiência</a></li>
+        <li><a href="#vida">Vida</a></li>
+        <li><a href="#alunas">Alunas</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--rosa btn--peq topo__cta" href="https://wa.me/5597984433028?text=Oi%20Yasha!%20Quero%20saber%20mais%20sobre%20as%20aulas." target="_blank" rel="noopener">Agendar aula<span class="sr-only"> (abre o WhatsApp em nova aba)</span></a>
+  </div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+  <section class="hero" aria-labelledby="titulo">
+    <div class="wrap">
+      <div class="hero__texto">
+        <p class="sobretitulo">Inglês online, método 1 a 1</p>
+        <h1 id="titulo">Aprenda inglês de forma leve, prática e personalizada.</h1>
+        <p class="abre">Destrave o inglês com um método pensado para a sua realidade: sem pressão, sem fórmulas engessadas, com presença e cuidado em cada aula.</p>
+        <div class="hero__acoes">
+          <a class="btn btn--rosa" href="https://wa.me/5597984433028?text=Oi%20Yasha!%20Quero%20saber%20mais%20sobre%20as%20aulas." target="_blank" rel="noopener">Agendar aula experimental<span class="sr-only"> (abre o WhatsApp em nova aba)</span> <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          <p class="zap">Ou chame no WhatsApp: <a href="https://wa.me/5597984433028?text=Oi%20Yasha!%20Quero%20saber%20mais%20sobre%20as%20aulas." target="_blank" rel="noopener">(97) 98443-3028<span class="sr-only"> (abre em nova aba)</span></a></p>
+        </div>
+        <ul class="fatos" aria-label="Como são as aulas">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>100% personalizado</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Conversação desde a primeira aula</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Acompanhamento próximo</li>
+        </ul>
+      </div>
+      <figure class="hero__foto">
+        <picture>
+          <source type="image/webp" srcset="assets/img/yasha-portrait-480.webp 480w, assets/img/yasha-portrait-720.webp 720w, assets/img/yasha-portrait-900.webp 900w" sizes="(min-width: 960px) 480px, 100vw">
+          <img src="assets/img/yasha-portrait.jpg" width="900" height="1582" alt="Teacher Yasha sorrindo, de blazer branco e blusa preta, com a mão perto do queixo." fetchpriority="high">
+        </picture>
+      </figure>
+    </div>
+  </section>
+
+  <section class="secao" id="verdade" aria-labelledby="t-verdade">
+    <div class="wrap dividido">
+      <div>
+        <p class="sobretitulo">Uma verdade silenciosa</p>
+        <h2 id="t-verdade">Talvez o problema nunca tenha sido você.</h2>
+        <p class="intro">Tantas pessoas tentam, desistem, e levam pra vida a sensação de que “não nasceram pro inglês”. Não é verdade. Era só o caminho errado.</p>
+      </div>
+      <ul class="dores">
+        <li><h3>Vergonha de falar</h3><p>Aquele frio que paralisa antes de soltar a primeira palavra.</p></li>
+        <li><h3>Sensação de travar</h3><p>Você entende, mas a fala não sai, e a frustração cresce.</p></li>
+        <li><h3>Métodos cansativos</h3><p>Apostilas que nunca conversam com a sua vida real.</p></li>
+        <li><h3>Inglês complicado demais</h3><p>Regras intermináveis que afastam você do que importa: comunicar.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao secao--cinza" id="sobre" aria-labelledby="t-sobre">
+    <div class="wrap jornada">
+      <figure class="jornada__foto">
+        <picture>
+          <source type="image/webp" srcset="assets/img/yasha-book-480.webp 480w, assets/img/yasha-book-720.webp 720w, assets/img/yasha-book-900.webp 900w" sizes="(min-width: 960px) 440px, 100vw">
+          <img src="assets/img/yasha-book.jpg" width="900" height="1350" alt="Yasha segurando um dicionário de inglês e português que cobre metade do rosto." loading="lazy" decoding="async">
+        </picture>
+        <blockquote class="citacao">
+          <p>“Mais do que ensinar inglês, eu cuido de pessoas que querem se comunicar com o mundo.”</p>
+        </blockquote>
+      </figure>
+      <div>
+        <p class="sobretitulo">A jornada</p>
+        <h2 id="t-sobre">Eu também já duvidei de mim.</h2>
+        <ol class="capitulos">
+          <li><p class="cap">Capítulo 1</p><h3>Um começo difícil</h3><p>Os primeiros contatos com o inglês foram pesados. Aulas mecânicas, vergonha, vontade de desistir.</p></li>
+          <li><p class="cap">Capítulo 2</p><h3>O quase desistir</h3><p>Houve um momento em que pensei: talvez isso não seja pra mim.</p></li>
+          <li><p class="cap">Capítulo 3</p><h3>O encontro que mudou tudo</h3><p>Uma professora me mostrou que aprender podia ser leve. Que o método certo abre portas que nenhum esforço sozinho abre.</p></li>
+          <li><p class="cap">Capítulo 4</p><h3>A descoberta</h3><p>Entendi que método é cuidado. É olhar pra pessoa antes de olhar pra gramática.</p></li>
+          <li><p class="cap">Capítulo 5</p><h3>A minha missão</h3><p>Hoje eu ensino do jeito que eu queria ter aprendido: com presença, escuta e propósito.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="metodo" aria-labelledby="t-metodo">
+    <div class="wrap">
+      <div class="cabeca">
+        <div>
+          <p class="sobretitulo">Metodologia</p>
+          <h2 id="t-metodo">Um método humano, moderno e feito pra você.</h2>
+        </div>
+        <p class="intro">Cada aluna é um universo. Por isso, não existe uma fórmula. Existe um caminho desenhado a duas mãos, no seu tempo, com a profundidade que só a presença permite.</p>
+      </div>
+      <ul class="metodo">
+        <li><h3>Adaptação individual</h3><p>Cada aluna recebe um plano construído sobre a sua história e os seus objetivos.</p></li>
+        <li><h3>Suporte próximo</h3><p>Estou com você entre as aulas. Dúvidas, áudios, palavras novas: tudo cabe.</p></li>
+        <li><h3>Prática real</h3><p>Conteúdos da sua vida: trabalho, viagens, séries, pessoas que você ama.</p></li>
+        <li><h3>Conversação desde cedo</h3><p>Você fala desde o primeiro dia. Sem espera, sem trava, sem julgamento.</p></li>
+        <li><h3>Processo leve</h3><p>Sem pressão, sem comparação. O ritmo é seu, e ele é respeitado.</p></li>
+        <li><h3>Acompanhamento contínuo</h3><p>Acompanho cada passo, ajusto, celebro. Você nunca está sozinha.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao secao--sem-topo" id="experiencia" aria-labelledby="t-experiencia">
+    <div class="wrap experiencia">
+      <div class="experiencia__texto">
+        <p class="sobretitulo">A experiência da aluna</p>
+        <h2 id="t-experiencia">Mais do que aulas. Uma experiência de cuidado.</h2>
+        <p class="intro">Cada detalhe é pensado para que você se sinta acolhida, vista e em movimento. Aprender vira algo bonito de viver.</p>
+        <ul class="itens">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><h3>Plano adaptado</h3><p>Construído com você na primeira conversa.</p></div></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><h3>Suporte entre aulas</h3><p>Sempre por perto, no seu ritmo.</p></div></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><h3>Direcionamento claro</h3><p>Você sempre sabe onde está e pra onde vai.</p></div></li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><h3>Prática constante</h3><p>Conversa, escuta e produção em todo encontro.</p></div></li>
+        </ul>
+      </div>
+      <figure class="experiencia__foto">
+        <picture>
+          <source type="image/webp" srcset="assets/img/yasha-lifestyle-480.webp 480w, assets/img/yasha-lifestyle-720.webp 720w, assets/img/yasha-lifestyle-900.webp 900w" sizes="(min-width: 960px) 460px, 100vw">
+          <img src="assets/img/yasha-lifestyle.jpg" width="900" height="1593" alt="Yasha de cabelo solto e blusa clara, sorrindo, em casa." loading="lazy" decoding="async">
+        </picture>
+        <figcaption class="semana">
+          <span class="semana__rotulo">Sua semana</span>
+          <span class="semana__texto">Aulas, áudios, leituras e uma presença próxima.</span>
+          <span class="semana__tag">100% online</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="secao secao--sem-topo" aria-labelledby="t-transformacao">
+    <div class="wrap">
+      <div class="painel painel--escuro">
+        <p class="sobretitulo">A transformação</p>
+        <h2 id="t-transformacao">Quando o inglês se abre, a sua vida se abre.</h2>
+        <ul class="ganhos">
+          <li><h3>Confiança real</h3><p>Falar sem medo de errar e gostar de se ouvir em inglês.</p></li>
+          <li><h3>Viagens leves</h3><p>Pedir, conversar, se conectar. O mundo encolhe.</p></li>
+          <li><h3>Oportunidades</h3><p>Reuniões, entrevistas, novos caminhos profissionais.</p></li>
+          <li><h3>Comunicação verdadeira</h3><p>Expressar quem você é, sem perder nenhuma camada sua.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="vida" aria-labelledby="t-vida">
+    <div class="wrap vida">
+      <div class="vida__texto">
+        <p class="sobretitulo">Lifestyle</p>
+        <h2 id="t-vida">Eu ensino quem eu sou.</h2>
+        <p class="intro">Acredito que presença é o maior presente que se dá a alguém. À família, aos amigos e aos meus alunos. Minha vida lenta, os cafés sem pressa e os momentos com quem eu amo me ensinam o tipo de aula que quero oferecer: inteira, calma e verdadeira.</p>
+        <ul class="valores">
+          <li><h3>Presença</h3><p>Estar inteira em cada encontro.</p></li>
+          <li><h3>Leveza</h3><p>Viver e ensinar sem peso.</p></li>
+          <li><h3>Verdade</h3><p>Tudo o que ofereço, eu vivo.</p></li>
+        </ul>
+      </div>
+      <figure class="vida__foto">
+        <picture>
+          <source type="image/webp" srcset="assets/img/yasha-sister-480.webp 480w, assets/img/yasha-sister-720.webp 720w, assets/img/yasha-sister-900.webp 900w" sizes="(min-width: 960px) 420px, 100vw">
+          <img src="assets/img/yasha-sister.jpg" width="900" height="1593" alt="Yasha ao lado da irmã pequena, as duas sorrindo para a câmera." loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Eu e minha irmã</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="secao secao--cinza" id="alunas" aria-labelledby="t-alunas">
+    <div class="wrap">
+      <p class="sobretitulo">Histórias reais</p>
+      <h2 id="t-alunas">Quem caminha comigo.</h2>
+      <div class="depoimentos">
+        <figure class="depo">
+          <blockquote><p>Eu já tinha desistido do inglês umas três vezes. Com a Yasha foi diferente: pela primeira vez não senti vergonha.</p></blockquote>
+          <figcaption><strong>Marina</strong><span>Aluna há 8 meses</span></figcaption>
+        </figure>
+        <figure class="depo">
+          <blockquote><p>Viajei sozinha pra Europa e me virei. Coisa que eu jurava que não ia conseguir.</p></blockquote>
+          <figcaption><strong>Camila</strong><span>Aluna há 1 ano</span></figcaption>
+        </figure>
+        <figure class="depo">
+          <blockquote><p>As aulas viraram um espaço meu. Saio mais leve, e falando mais inglês do que eu imaginava.</p></blockquote>
+          <figcaption><strong>Larissa</strong><span>Aluna há 6 meses</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="contato" aria-labelledby="t-contato">
+    <div class="wrap">
+      <div class="painel painel--rosa">
+        <div>
+          <p class="sobretitulo">Comece sem medo</p>
+          <h2 id="t-contato">Que tal a gente só conversar?</h2>
+          <p class="intro">Sem compromisso. Sem teste. Sem cobrança. Só uma conversa pra você sentir como pode ser leve recomeçar, no seu tempo, do seu jeito.</p>
+        </div>
+        <div class="contato__acoes">
+          <a class="btn btn--branco" href="https://wa.me/5597984433028?text=Oi%20Yasha!%20Quero%20saber%20mais%20sobre%20as%20aulas." target="_blank" rel="noopener">Falar com a Yasha<span class="sr-only"> (abre o WhatsApp em nova aba)</span> <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          <ul class="canais">
+            <li><svg aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp (97) 98443-3028</li>
+            <li><svg aria-hidden="true"><use href="#i-insta"/></svg><a href="https://www.instagram.com/teacher_yasha/" target="_blank" rel="noopener">@teacher_yasha no Instagram<span class="sr-only"> (abre em nova aba)</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="rodape__marca">
+      <p class="marca">Teacher <b>Yasha</b></p>
+      <p>Inglês com presença, propósito e leveza.</p>
+    </div>
+    <nav aria-label="Rodapé">
+      <ul class="rodape__links">
+        <li><a href="#sobre">História</a></li>
+        <li><a href="#metodo">Método</a></li>
+        <li><a href="#experiencia">Experiência</a></li>
+        <li><a href="#vida">Vida</a></li>
+        <li><a href="#alunas">Alunas</a></li>
+      </ul>
+    </nav>
+    <ul class="rodape__redes">
+      <li><a href="https://www.instagram.com/teacher_yasha/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>Instagram<span class="sr-only"> (abre em nova aba)</span></a></li>
+      <li><a href="https://wa.me/5597984433028?text=Oi%20Yasha!%20Quero%20saber%20mais%20sobre%20as%20aulas." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp<span class="sr-only"> (abre em nova aba)</span></a></li>
+    </ul>
+    <p class="rodape__fim">© 2026 Teacher Yasha. Feito com presença.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var botao = document.querySelector('.menu-btn');
+  var menu = document.getElementById('menu');
+  if (!botao || !menu) return;
+  var uso = botao.querySelector('use');
+  var texto = botao.querySelector('span');
+  function definir(aberto) {
+    botao.setAttribute('aria-expanded', String(aberto));
+    menu.classList.toggle('aberto', aberto);
+    uso.setAttribute('href', aberto ? '#i-fechar' : '#i-menu');
+    texto.textContent = aberto ? 'Fechar' : 'Menu';
+  }
+  botao.addEventListener('click', function () {
+    definir(botao.getAttribute('aria-expanded') !== 'true');
+  });
+  menu.addEventListener('click', function (e) {
+    if (e.target.closest('a')) definir(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && botao.getAttribute('aria-expanded') === 'true') {
+      definir(false);
+      botao.focus();
+    }
+  });
+})();
+</script>
+</body>
+</html>
